@@ -1,4 +1,5 @@
 balance = 0
+key_documents = {}
 def check_balance():
     print(f"Your current balance is {balance}")
     print("==============================")
@@ -70,7 +71,7 @@ if __name__ == "__main__":
         elif choice == '5':
             kyc_docs = {}
             n_documents = int(input("Enter documents you want to add: "))
-            for i in n_documents:
+            for i in range(n_documents):
                 key = ("Enter the document type")
                 value = ("Enter the document no.")
                 kyc_docs[key] = value
@@ -85,3 +86,4 @@ if __name__ == "__main__":
             print("Invalid choice")
 
     print("Thank you for using Banking Application")
+
